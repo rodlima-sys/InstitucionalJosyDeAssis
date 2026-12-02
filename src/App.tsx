@@ -374,7 +374,7 @@ function App() {
           <div className="flex flex-col justify-center">
             <p className="text-[11px] font-extrabold uppercase tracking-[.2em] text-[#BCE3D6]">vamos conversar?</p>
             <h2 className="mt-5 max-w-lg font-display text-4xl leading-[1.05] tracking-tight sm:text-5xl lg:text-[3.2rem]">
-              Você não tem que carregar isso sozinho.
+              Você não precisa passar por isso sem apoio.
             </h2>
             <p className="mt-6 max-w-md text-[1.05rem] leading-[1.75] text-[#B8D4D8]">
               Educar com respeito transforma o futuro. Dê o primeiro passo — vamos conversar com calma e descobrir juntos o que faz sentido para a sua família.
